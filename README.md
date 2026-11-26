@@ -1,0 +1,1 @@
+# thailande-2027
